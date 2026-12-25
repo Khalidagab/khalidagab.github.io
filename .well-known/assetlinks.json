@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.khalidagab.beitna",
+      "sha256_cert_fingerprints": [
+        "62:79:7D:7C:19:A1:31:8A:B0:E8:74:DB:EB:67:89:FF:76:A7:99:A7:78:91:C7:9A:15:33:86:9F:60:4F:DF:38"
+      ]
+    }
+  }
+]
